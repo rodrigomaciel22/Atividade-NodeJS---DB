@@ -1,0 +1,20 @@
+{
+  "name": "classic-rock-api",
+  "version": "1.0.0",
+  "description": "API REST de produtos da Classic & Rock Music Store (Node.js, Express e MySQL)",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "mysql2": "^3.11.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
